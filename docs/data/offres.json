@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-11-30T16:36:39.669822+00:00",
+  "last_run": "2026-12-01T23:29:07.283288+00:00",
   "note": "Données de démonstration — seront remplacées par les vraies offres au premier passage de l'automatisation GitHub Actions.",
   "offres": [
     {
@@ -7362,6 +7362,48 @@
       "created_at": null,
       "apply_url": "https://www.meteojob.com/jobs/58365511?utm_source=labonnealternance&utm_medium=aggregator-free&utm_campaign=alternance",
       "description": "<p>  Ce que le GEIQ vous propose :  <br />  <br />  Un contrat en alternance  <br />  permettant d'apprendre un métier, de développer vos compétences et d'acquérir une nouvelle expérience professionnelle.  <br />  <br />  Un parcours sécurisant  <br />  avec un accompagnement socio-professionnel tout le long de votre parcours.  <br />  <br />  Une formation qualifiante  <br />  afin d'obtenir une certification professionnelle reconnue sur le marché de l'emploi.  <br />  <br />  Une opportunité d'emploi durable </p> <p>Le GEIQ des industries d'Oc porte le contrat de travail et ainsi accompagne "
+    },
+    {
+      "id": "6b0f5564dfc2c41b753eeb39",
+      "sector": "pharma",
+      "sector_label": "Industrie pharmaceutique",
+      "title": "Conducteur / Conductrice d'appareils des industries chimiques (H/F)",
+      "company": "GEIQ MULTISECTORIEL RESSOURCES HUMAINES",
+      "city": "60610 Lacroix-Saint-Ouen",
+      "department": null,
+      "diploma_level": null,
+      "contract_type": "Professionnalisation",
+      "created_at": null,
+      "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/216YSWH",
+      "description": "possibilité de travailler sur le site de Lacroix st Ouen et/ou Coudun.\n\nPoste de conditionnement : \n- Veiller à la qualité et quantité des produits qui sortent de la chaine de production, afin d'obtenir un produit conforme aux règles et aux normes\n- Utiliser et contrôler des machines de production industrielles automatisées ou semi-automatiques, contrôler les opérations, détecter et signaler les anomalies\n- Gérer l'approvisionnement : alimenter le poste de travail en matières premières, articles de conditionnement et petit matériel et en vérifier la conformité\n- Renseigner les documents de pro"
+    },
+    {
+      "id": "6b0f1ea2dfc2c41b753ee5b7",
+      "sector": "pharma",
+      "sector_label": "Industrie pharmaceutique",
+      "title": "Conducteur de ligne de fabrication (h/f)",
+      "company": "ADECCO",
+      "city": "Étaples (62)",
+      "department": null,
+      "diploma_level": null,
+      "contract_type": "Apprentissage, Professionnalisation",
+      "created_at": null,
+      "apply_url": "https://www.meteojob.com/jobs/58427369?utm_source=labonnealternance&utm_medium=aggregator-free&utm_campaign=alternance",
+      "description": "RECRUTEMENT CDI INTÉRIMAIRE - DÉMARRAGE JANVIER 2027 <p>  Vous avez une première expérience réussie dans l'industrie et souhaitez construire un parcours professionnel stable ? Rejoignez-nous en  <strong>CDI Intérimaire</strong>  et développez vos compétences grâce à un parcours de formation qualifiant de  <strong>Conducteur d'Installations et de Machines Automatisées (CIMA)</strong> </p> <p>  <strong>Vos missions :</strong> </p> <ul>  <li>Conduite de lignes et de machines automatisées</li>  <li>Approvisionnement des installations</li>  <li>Contrôle qualité des produits</li>  <li>Réalisation de"
+    },
+    {
+      "id": "6b0f5215dfc2c41b753ee632",
+      "sector": "environnement",
+      "sector_label": "Environnement",
+      "title": "ALTERNANCE : BUT HSE - Technicienne/Technicien Prévention des risques F/H",
+      "company": "EDF",
+      "city": "01150 Saint-Vulbas",
+      "department": null,
+      "diploma_level": "Licence, BUT, Licence Pro (Bac+3)",
+      "contract_type": "Apprentissage, Professionnalisation",
+      "created_at": null,
+      "apply_url": "https://www.edf.fr/edf-recrute/offre/detail/2026-187565?idOrigine=502",
+      "description": "Vous souhaitez enrichir vos compétences dans le domaine du nucléaire et vivre une expérience professionnelle avec de vraies responsabilités ?\r\n\r\n🌐 Votre environnement   \r\nUn Groupe international, champion de la croissance bas carbone qui lutte au quotidien contre le réchauffement climatique !\r\nUne entreprise engagée depuis plus de 30 ans aux côtés du sport français, partenaire de Paris 2024.\r\nUn Groupe animé de valeurs fortes et qui confie à ses collaboratrices et collaborateurs des missions challengeantes et innovantes.\r\n\r\nDécouvrez en images nos orientations et nos valeurs sur la chaîne YouT"
     }
   ]
 }
