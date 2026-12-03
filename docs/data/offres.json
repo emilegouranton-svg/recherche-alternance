@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-01T23:29:07.283288+00:00",
+  "last_run": "2026-12-03T04:38:19.440137+00:00",
   "note": "Données de démonstration — seront remplacées par les vraies offres au premier passage de l'automatisation GitHub Actions.",
   "offres": [
     {
@@ -7404,6 +7404,20 @@
       "created_at": null,
       "apply_url": "https://www.edf.fr/edf-recrute/offre/detail/2026-187565?idOrigine=502",
       "description": "Vous souhaitez enrichir vos compétences dans le domaine du nucléaire et vivre une expérience professionnelle avec de vraies responsabilités ?\r\n\r\n🌐 Votre environnement   \r\nUn Groupe international, champion de la croissance bas carbone qui lutte au quotidien contre le réchauffement climatique !\r\nUne entreprise engagée depuis plus de 30 ans aux côtés du sport français, partenaire de Paris 2024.\r\nUn Groupe animé de valeurs fortes et qui confie à ses collaboratrices et collaborateurs des missions challengeantes et innovantes.\r\n\r\nDécouvrez en images nos orientations et nos valeurs sur la chaîne YouT"
+    },
+    {
+      "id": "6b10a3f04ff2f5008fffcfa9",
+      "sector": "environnement",
+      "sector_label": "Environnement",
+      "title": "Assistant QHSE et Maintenance en Alternance H/F",
+      "company": "BIG GROUPE",
+      "city": "75001 Paris",
+      "department": null,
+      "diploma_level": "CAP, BEP (Infrabac)",
+      "contract_type": "Apprentissage, Professionnalisation",
+      "created_at": null,
+      "apply_url": "https://r.holeest.com/redirect?jd_token=JWjDzQ&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86085529.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D86085529",
+      "description": "Vous aimez faire le lien entre terrain, organisation et suivi QHSE ?  \n  \nChez Big Fernand, vous accompagnez les sujets qualité, sécurité, hygiène et maintenance au plus près des équipes et des sites.  \n  \nVous travaillez avec les responsables de restaurant, les prestataires et les interlocuteurs internes pour suivre les demandes, contrôler les écarts et faire avancer les actions.  \n  \nLe rôle s'inscrit dans un rythme de suivi régulier, avec des priorités qui évoluent selon les besoins du terrain et les urgences de maintenance.  \n  \nVos missions :  \n  \n- Suivre les actions QHSE et relancer les"
     }
   ]
 }
