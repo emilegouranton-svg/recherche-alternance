@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-11T21:43:38.910916+00:00",
+  "last_run": "2026-12-12T20:26:39.755429+00:00",
   "note": "Données de démonstration — seront remplacées par les vraies offres au premier passage de l'automatisation GitHub Actions.",
   "offres": [
     {
@@ -7544,6 +7544,34 @@
       "created_at": null,
       "apply_url": "https://r.holeest.com/redirect?jd_token=MfN48j&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86400953.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D86400953",
       "description": "Bertrand Franchise est le leader français de la restauration thématique avec ses enseignes telles que : Au Bureau, Hippopotamus, LÉON, Volfoni, PITAYA Thaï Street Food, JOYO, Paradis du Fruit, Hanoï Cà Phê, ou encore Chik'Chill.\n\nAvec Bertrand Casual Food, notre ambition est de continuer notre développement en France et en Europe autour de concepts originaux et gourmands !\n\nNous recherchons en APPRENTISSAGE, un(e) Assistant Hygiène et Qualité H/F afin de rejoindre l'équipe Qualité à compter de JANVIER 2027\n\nLes missions au MENU :\n- Assurer le suivi et l'analyse des contrôles d'hygiène et des r"
+    },
+    {
+      "id": "6b1c838a252063872989987b",
+      "sector": "pharma",
+      "sector_label": "Industrie pharmaceutique",
+      "title": "Apprenti - Chargé de mission Qualité et Gestion des Risques (H/F)",
+      "company": "ASSOCIATION CHAMPIONNET",
+      "city": "74700 Sallanches",
+      "department": null,
+      "diploma_level": "Licence, BUT, Licence Pro (Bac+3)",
+      "contract_type": "Apprentissage",
+      "created_at": null,
+      "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/217NSJY",
+      "description": "L'Association Championnet accompagne des enfants, adolescents et personnes en situation de vulnérabilité au sein de différents établissements et services du secteur médico-social et de la protection de l'enfance.\n\nDans le cadre du développement et du déploiement de sa démarche qualité, l'association souhaite accueillir un(e) apprenti(e) préparant un Master 1 ou un Master 2 afin de contribuer à l'amélioration continue des pratiques professionnelles et à l'harmonisation des outils et procédures au sein de ses établissements et services.\n\nPrise de poste: début de l'année 2027\n\nMISSIONS\nSous la re"
+    },
+    {
+      "id": "6b1cf6784a20adeb8548ec54",
+      "sector": "pharma",
+      "sector_label": "Industrie pharmaceutique",
+      "title": "Conducteur de ligne de production -traitement  pièces aéronautiques H/F",
+      "company": "UIMM",
+      "city": "31600 Muret",
+      "department": null,
+      "diploma_level": "Bac, Bac Pro, BP (Bac)",
+      "contract_type": "Apprentissage, Professionnalisation",
+      "created_at": null,
+      "apply_url": "https://www.meteojob.com/jobs/58644499?utm_source=labonnealternance&utm_medium=aggregator-free&utm_campaign=alternance",
+      "description": "<p>  Ce que le GEIQ vous propose :  <br />  <br />  Un contrat en alternance  <br />  permettant d'apprendre un métier, de développer vos compétences et d'acquérir une nouvelle expérience professionnelle.  <br />  <br />  Un parcours sécurisant  <br />  avec un accompagnement socio-professionnel tout le long de votre parcours.  <br />  <br />  Une formation qualifiante  <br />  afin d'obtenir une certification professionnelle reconnue sur le marché de l'emploi.  <br />  <br />  Une opportunité d'emploi durable </p> <p>Le GEIQ des industries d’Oc porte le contrat de travail et ainsi accompagne "
     }
   ]
 }
