@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-13T19:44:36.820057+00:00",
+  "last_run": "2026-12-14T21:59:58.103346+00:00",
   "note": "Données de démonstration — seront remplacées par les vraies offres au premier passage de l'automatisation GitHub Actions.",
   "offres": [
     {
@@ -7572,6 +7572,62 @@
       "created_at": null,
       "apply_url": "https://www.meteojob.com/jobs/58644499?utm_source=labonnealternance&utm_medium=aggregator-free&utm_campaign=alternance",
       "description": "<p>  Ce que le GEIQ vous propose :  <br />  <br />  Un contrat en alternance  <br />  permettant d'apprendre un métier, de développer vos compétences et d'acquérir une nouvelle expérience professionnelle.  <br />  <br />  Un parcours sécurisant  <br />  avec un accompagnement socio-professionnel tout le long de votre parcours.  <br />  <br />  Une formation qualifiante  <br />  afin d'obtenir une certification professionnelle reconnue sur le marché de l'emploi.  <br />  <br />  Une opportunité d'emploi durable </p> <p>Le GEIQ des industries d’Oc porte le contrat de travail et ainsi accompagne "
+    },
+    {
+      "id": "6b1fb8f467cd10e2de91eb34",
+      "sector": "sante_diagnostic",
+      "sector_label": "Santé et diagnostic",
+      "title": "Technicien / Technicienne de laboratoires d'analyses médicales",
+      "company": "BIOGROUP CORSE",
+      "city": "20110 Propriano",
+      "department": null,
+      "diploma_level": null,
+      "contract_type": "Apprentissage",
+      "created_at": null,
+      "apply_url": "https://hub-alternance.opcoep.fr/jeune/je-cherche-un-emploi/offre-emploi/6b1fb8f3b77b45565941fcba",
+      "description": "Réalise et traite des prélèvements biologiques en vue d'analyses biomédicales selon la prescription médicale, dans un objectif de diagnostic, dépistage, traitement, prévention ou de recherche. \\nPeut réaliser des prélèvements biologiques spécifiques (sang, sécrétions, ...)."
+    },
+    {
+      "id": "6b1fb6f7285fb2371c22a40f",
+      "sector": "sante_diagnostic",
+      "sector_label": "Santé et diagnostic",
+      "title": "Technicien / Technicienne de biologie médicale",
+      "company": "LABORATOIRE 2A2B",
+      "city": "20137 Porto-Vecchio",
+      "department": null,
+      "diploma_level": null,
+      "contract_type": "Apprentissage",
+      "created_at": null,
+      "apply_url": "https://hub-alternance.opcoep.fr/jeune/je-cherche-un-emploi/offre-emploi/6b1fb6f7b77b45565941fcb2",
+      "description": "Réalise et traite des prélèvements biologiques en vue d'analyses biomédicales selon la prescription médicale, dans un objectif de diagnostic, dépistage, traitement, prévention ou de recherche. \\nPeut réaliser des prélèvements biologiques spécifiques (sang, sécrétions, ...)."
+    },
+    {
+      "id": "6b1fb627285fb2371c22a36c",
+      "sector": "sante_diagnostic",
+      "sector_label": "Santé et diagnostic",
+      "title": "Technicien / Technicienne de biologie médicale",
+      "company": "BIOGROUP CORSE",
+      "city": "20250 Corte",
+      "department": null,
+      "diploma_level": null,
+      "contract_type": "Apprentissage",
+      "created_at": null,
+      "apply_url": "https://hub-alternance.opcoep.fr/jeune/je-cherche-un-emploi/offre-emploi/6b1fb627b77b45565941fcae",
+      "description": "Réalise et traite des prélèvements biologiques en vue d'analyses biomédicales selon la prescription médicale, dans un objectif de diagnostic, dépistage, traitement, prévention ou de recherche. \\nPeut réaliser des prélèvements biologiques spécifiques (sang, sécrétions, ...)."
+    },
+    {
+      "id": "6b201af2d1bcee61e067dc5a",
+      "sector": "environnement",
+      "sector_label": "Environnement",
+      "title": "Technicien de chantier dépollution en Alternance (H/F)",
+      "company": "REMEDIATION SOLUTION VALORIZATION ENVIRONMENT",
+      "city": "27 Avenue des Catelines 69720 Saint-Laurent-de-Mure",
+      "department": null,
+      "diploma_level": null,
+      "contract_type": "Apprentissage",
+      "created_at": null,
+      "apply_url": "https://api.mytalentplug.com/job/v1/joboffer/redirect?id=3409abad-aea4-4e1e-9e0c-4ef049d99aee",
+      "description": "Missions Principales<br /><br />En tant qu'alternant Technicien de chantier dépollution, vous jouerez un rôle essentiel dans la réalisation de projets de dépollution ambitieux et innovants. Vous serez accompagné par un tuteur expérimenté et serez formé au fils du temps lors des opérations sur le terrain.<br /><br />Vos Missions<br /><br />- Préparer les chantiers : lire les plans, organiser les installations, planifier les tâches<br />- Participer et suivre l'avancement des travaux et le respect des délais<br />- Gérer les approvisionnements : commandes de matériaux, matériel, location d'engin"
     }
   ]
 }
