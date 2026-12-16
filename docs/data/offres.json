@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-14T21:59:58.103346+00:00",
+  "last_run": "2026-12-16T00:56:28.336467+00:00",
   "note": "Données de démonstration — seront remplacées par les vraies offres au premier passage de l'automatisation GitHub Actions.",
   "offres": [
     {
@@ -7628,6 +7628,34 @@
       "created_at": null,
       "apply_url": "https://api.mytalentplug.com/job/v1/joboffer/redirect?id=3409abad-aea4-4e1e-9e0c-4ef049d99aee",
       "description": "Missions Principales<br /><br />En tant qu'alternant Technicien de chantier dépollution, vous jouerez un rôle essentiel dans la réalisation de projets de dépollution ambitieux et innovants. Vous serez accompagné par un tuteur expérimenté et serez formé au fils du temps lors des opérations sur le terrain.<br /><br />Vos Missions<br /><br />- Préparer les chantiers : lire les plans, organiser les installations, planifier les tâches<br />- Participer et suivre l'avancement des travaux et le respect des délais<br />- Gérer les approvisionnements : commandes de matériaux, matériel, location d'engin"
+    },
+    {
+      "id": "6b20781e4a20adeb8548f3dd",
+      "sector": "pharma",
+      "sector_label": "Industrie pharmaceutique",
+      "title": "Contrôleur qualité en alternance (H/F)",
+      "company": "THOM",
+      "city": "93160 Noisy-le-Grand",
+      "department": null,
+      "diploma_level": "Bac, Bac Pro, BP (Bac)",
+      "contract_type": "Apprentissage",
+      "created_at": null,
+      "apply_url": "https://histoiredor.career-portal.io/jobs/6b1def90f3969a3e44c581db?utm_source=francetravail",
+      "description": "Histoire d'Or est le leader sur le marché de la bijouterie horlogerie en France. Notre succès réside dans la promesse de rendre le bijou accessible au plus grand nombre.\nEnseigne du groupe THOM, leader européen de la bijouterie, nous faisons partie d'une aventure collective qui rassemble plus de 6500 collaborateurs, génère plus de 1 milliard d'euros de chiffre d'affaires et s'appuie sur un réseau de 1100 magasins à travers l'Europe.\n\nNous nous exprimons à travers nos sept marques à forte notoriété nationale (Histoire d'Or, Marc Orian, TrésOr, Agatha, Stroili Oro, Franco Gioielli et Oro Vivo). "
+    },
+    {
+      "id": "6b21c70b4a20adeb8548f59a",
+      "sector": "environnement",
+      "sector_label": "Environnement",
+      "title": "Apprentissage Janvier 2027 - Assistant Hygiène et Qualité H/F",
+      "company": "BERTRAND FRANCHISE CORP.",
+      "city": "92300 Levallois-Perret",
+      "department": null,
+      "diploma_level": null,
+      "contract_type": "Apprentissage, Professionnalisation",
+      "created_at": null,
+      "apply_url": "https://r.holeest.com/redirect?jd_token=NkW00o&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86512753.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D86512753",
+      "description": "Nous recherchons en APPRENTISSAGE, un(e) Assistant Hygiène et Qualité H/F afin de rejoindre l'équipe Qualité à compter de JANVIER 2027\n\nLes missions au MENU :\n- Assurer le suivi et l'analyse des contrôles d'hygiène et des résultats microbiologiques, participer à l'identification des écarts et au suivi des actions correctives, contribuer à la préparation des audits et à la vérification du respect des bonnes pratiques d'hygiène en restaurant.\n- Suivre les indicateurs qualité et sanitaires, les plans d'actions, les retours des autorités et les réclamations clients liées à la sécurité sanitaire, t"
     }
   ]
 }
