@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-17T11:28:03.900528+00:00",
+  "last_run": "2026-12-18T10:57:13.332119+00:00",
   "note": "Données de démonstration — seront remplacées par les vraies offres au premier passage de l'automatisation GitHub Actions.",
   "offres": [
     {
@@ -7656,6 +7656,34 @@
       "created_at": null,
       "apply_url": "https://r.holeest.com/redirect?jd_token=NkW00o&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86512753.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D86512753",
       "description": "Nous recherchons en APPRENTISSAGE, un(e) Assistant Hygiène et Qualité H/F afin de rejoindre l'équipe Qualité à compter de JANVIER 2027\n\nLes missions au MENU :\n- Assurer le suivi et l'analyse des contrôles d'hygiène et des résultats microbiologiques, participer à l'identification des écarts et au suivi des actions correctives, contribuer à la préparation des audits et à la vérification du respect des bonnes pratiques d'hygiène en restaurant.\n- Suivre les indicateurs qualité et sanitaires, les plans d'actions, les retours des autorités et les réclamations clients liées à la sécurité sanitaire, t"
+    },
+    {
+      "id": "6b24ef72c1b7c9a2b4a8f52b",
+      "sector": "environnement",
+      "sector_label": "Environnement",
+      "title": "Préventeur SST en alternance (H/F)",
+      "company": "COMETE-J.PARIS",
+      "city": "38280 Anthon",
+      "department": null,
+      "diploma_level": null,
+      "contract_type": "Apprentissage, Professionnalisation",
+      "created_at": null,
+      "apply_url": "https://fayatmetal.jobs.fayat.com/?job=13817&origine=directemploi",
+      "description": "<p>Notre offre</p><p>En support de la Préventrice SST, vos principales missions seront les suivantes :</p><p>- Participer à l'identification, à l'évaluation et à la prévention des risques professionnel (mise à jour du DUERP, rédaction de fiche sécurité).<br />- Déployer des actions de sensibilisation et de communication en matière de santé et sécurité (création de support, affichage, causerie sécurité).<br />- Participer aux analyses d'accidents, aux visites sécurité et à la mise en oeuvre des plans d'actions.<br />- Assurer le suivi des indicateurs HSE et contribuer aux démarches d'améliorati"
+    },
+    {
+      "id": "6b240651ec80293a23cb2063",
+      "sector": "environnement",
+      "sector_label": "Environnement",
+      "title": "Préventeur SST en alternance H/F",
+      "company": "FAYAT METAL",
+      "city": "Chemin de Revois 38280 Anthon",
+      "department": null,
+      "diploma_level": null,
+      "contract_type": "Apprentissage",
+      "created_at": null,
+      "apply_url": "https://api.mytalentplug.com/job/v1/joboffer/redirect?id=516d4316-4fbb-4edd-9c70-649202b9b9cd",
+      "description": "Notre offre<br /><br />En support de la Préventrice SST, vos principales missions seront les suivantes :<br />\t\t<br />Participer à l'identification, à l'évaluation et à la prévention des risques professionnel (mise à jour du DUERP, rédaction de fiche sécurité).<br />Déployer des actions de sensibilisation et de communication en matière de santé et sécurité (création de support, affichage, causerie sécurité).<br />Participer aux analyses d'accidents, aux visites sécurité et à la mise en oeuvre des plans d'actions.<br />Assurer le suivi des indicateurs HSE et contribuer aux démarches d'améliorat"
     }
   ]
 }
