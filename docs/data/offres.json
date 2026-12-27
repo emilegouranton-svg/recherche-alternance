@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-26T11:28:16.946834+00:00",
+  "last_run": "2026-12-27T11:37:13.899718+00:00",
   "note": "Données de démonstration — seront remplacées par les vraies offres au premier passage de l'automatisation GitHub Actions.",
   "offres": [
     {
@@ -7712,6 +7712,20 @@
       "created_at": null,
       "apply_url": "https://www.edf.fr/edf-recrute/offre/detail/2026-188596?idOrigine=502",
       "description": "ENVIE DE CHANGER LE MONDE CHEZ EDF CHOOZ ! 💡\r\nDeviens un(e) Acteur(trice) de la Performance Environnementale au Cœur de l'Energie ! 🚀\r\n\r\nChez EDF, on te propose une alternance qui a du sens, au cœur de la centrale nucléaire de Chooz (08). Ici, on ne cherche pas juste des CV, mais des pépites prêtes à s'investir et à innover pour une énergie durable et responsable.\r\n\r\nTa mission, si tu l'acceptes (et tu devrais !) : Intégrer le service Technique Environnement et devenir un expert en instrumentation et analyse, contribuant directement à la protection de l'environnement !\r\nEn étroite collaboratio"
+    },
+    {
+      "id": "6b3049ff072bc30ac0b5470a",
+      "sector": "pharma",
+      "sector_label": "Industrie pharmaceutique",
+      "title": "Technicien de laboratoire d'analyses environnementales (H/F)",
+      "company": "NEW NET 3D",
+      "city": "08000 Charleville-Mézières",
+      "department": null,
+      "diploma_level": null,
+      "contract_type": "Apprentissage",
+      "created_at": null,
+      "apply_url": "https://www.meteojob.com/jobs/58860960?utm_source=pole-emploi&utm_medium=aggregator-free",
+      "description": "Description du poste :\n\nEn tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises &amp; organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.\nL'entreprise EDF recherche actuellement des profils ENVIE DE CHANGER LE MONDE CHEZ EDF CHOOZ !\n\nDeviens un(e) Acteur(trice) de la Performance Environnementale au Cœur de l'Energie !\n\nChez EDF, on te propose une alternance qui a du sens, au cœur de la centrale nucléaire de Chooz (08). Ici, on ne cherche pas juste des CV, "
     }
   ]
 }
