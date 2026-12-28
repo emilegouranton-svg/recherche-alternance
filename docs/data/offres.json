@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-27T11:37:13.899718+00:00",
+  "last_run": "2026-12-28T13:56:38.106152+00:00",
   "note": "Données de démonstration — seront remplacées par les vraies offres au premier passage de l'automatisation GitHub Actions.",
   "offres": [
     {
@@ -7726,6 +7726,20 @@
       "created_at": null,
       "apply_url": "https://www.meteojob.com/jobs/58860960?utm_source=pole-emploi&utm_medium=aggregator-free",
       "description": "Description du poste :\n\nEn tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises &amp; organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.\nL'entreprise EDF recherche actuellement des profils ENVIE DE CHANGER LE MONDE CHEZ EDF CHOOZ !\n\nDeviens un(e) Acteur(trice) de la Performance Environnementale au Cœur de l'Energie !\n\nChez EDF, on te propose une alternance qui a du sens, au cœur de la centrale nucléaire de Chooz (08). Ici, on ne cherche pas juste des CV, "
+    },
+    {
+      "id": "6b30bcff072bc30ac0b54860",
+      "sector": "pharma",
+      "sector_label": "Industrie pharmaceutique",
+      "title": "Conducteur de ligne de production -traitement  pièces aéronautiques H/F",
+      "company": "UIMM",
+      "city": "31600 Muret",
+      "department": null,
+      "diploma_level": "Bac, Bac Pro, BP (Bac)",
+      "contract_type": "Apprentissage, Professionnalisation",
+      "created_at": null,
+      "apply_url": "https://www.meteojob.com/jobs/58890689?utm_source=labonnealternance&utm_medium=aggregator-free&utm_campaign=alternance",
+      "description": "<p>  Ce que le GEIQ vous propose :  <br />  <br />  Un contrat en alternance  <br />  permettant d'apprendre un métier, de développer vos compétences et d'acquérir une nouvelle expérience professionnelle.  <br />  <br />  Un parcours sécurisant  <br />  avec un accompagnement socio-professionnel tout le long de votre parcours.  <br />  <br />  Une formation qualifiante  <br />  afin d'obtenir une certification professionnelle reconnue sur le marché de l'emploi.  <br />  <br />  Une opportunité d'emploi durable </p> <p>Le GEIQ des industries d’Oc porte le contrat de travail et ainsi accompagne "
     }
   ]
 }
